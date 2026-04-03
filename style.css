@@ -1,0 +1,31 @@
+body {
+    scroll-behavior: smooth;
+}
+
+/* Hero Section */
+.hero {
+    height: 100vh;
+    background: url("https://i.postimg.cc/d3SgxGWC/bg.jpg") center/cover no-repeat;
+}
+
+/* Skill Cards */
+.skill-card {
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.skill-card:hover {
+    transform: translateY(-10px);
+    background: #fff3cd;
+}
+
+/* Navbar */
+.navbar-brand {
+    font-size: 1.5rem;
+}
+
+/* Typing animation styling */
+.typing-text {
+    font-size: 1.3rem;
+    font-weight: 500;
+    height: 40px;
+}
